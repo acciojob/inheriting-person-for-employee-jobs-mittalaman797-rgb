@@ -1,4 +1,4 @@
-// complete this code
+//
 class Person {
   constructor(name, age) {
     this.name = name;
@@ -26,3 +26,5 @@ class Employee extends Person {
 // Do not change the code below this line
 window.Person = Person;
 window.Employee = Employee;
+
+
