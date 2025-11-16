@@ -23,8 +23,6 @@ class Employee extends Person {
   }
 }
 
-// Do not change the code below this line
+// Do not change this line
 window.Person = Person;
 window.Employee = Employee;
-
-
